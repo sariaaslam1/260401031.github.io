@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saria Aslam | Electrical Engineering Student, IST</title>
+<meta name="description" content="Portfolio of Saria Aslam, Electrical Engineering student at the Institute of Space Technology (IST), Islamabad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef3f8; --surface:#ffffff; --ink:#14233b; --muted:#4d5d75;
+  --line:#cfd9e6; --accent:#2446d6; --accent-ink:#ffffff; --signal:#e8890c;
+  --head:"Space Grotesk","Segoe UI",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1a2c; --surface:#16253d; --ink:#e8eef8; --muted:#a3b2c8;
+        --line:#2a3c58; --accent:#7f9bff; --accent-ink:#0f1a2c; --signal:#ffb04a;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+
+/* Navigation */
+.nav{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:1.25rem;padding:.75rem 1rem}
+.brand{font-family:var(--head);font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.1rem;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav li a{color:var(--muted);text-decoration:none;font-weight:600;white-space:nowrap}
+.nav li a:hover{color:var(--accent)}
+
+/* Layout */
+main{max-width:860px;margin:0 auto;padding:0 1.25rem}
+section{padding:3rem 0 1rem}
+h2{font-family:var(--head);font-size:1.7rem;margin:0 0 1.25rem;padding-left:.85rem;border-left:5px solid var(--signal);line-height:1.2}
+h3{font-family:var(--head);font-size:1.15rem;margin:0 0 .3rem}
+p{margin:0 0 1rem;max-width:62ch}
+
+/* Hero */
+.hero{padding:3.5rem 0 2rem;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;background-position:-1px -1px;border-bottom:1px solid var(--line)}
+.hero .wrap{max-width:860px;margin:0 auto;padding:0 1.25rem}
+.hero .tag{display:inline-block;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.25rem .9rem;font-weight:600;color:var(--muted);font-size:.95rem}
+.hero h1{font-family:var(--head);font-size:clamp(2.6rem,11vw,4.6rem);line-height:1.02;margin:1rem 0 .75rem;letter-spacing:-.02em}
+.hero p{font-size:1.2rem;color:var(--muted)}
+.wave{display:block;width:100%;height:80px;margin:1.5rem 0}
+.wave path{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:0;animation:trace 2.4s ease-out}
+@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent);background:var(--surface)}
+.reg{margin-top:1.25rem;font-size:.95rem;color:var(--muted)}
+
+/* Education timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{content:"";position:absolute;left:-2.1rem;top:.45rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.timeline .meta{color:var(--muted);margin:0}
+
+/* Skills */
+.skills{display:grid;gap:1.25rem}
+.chips{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.chips li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.3rem .8rem;font-weight:600}
+.skills h3{color:var(--muted);font-size:1rem}
+
+/* Cards */
+.cards{display:grid;gap:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.2rem 1.3rem}
+.card p{margin:.4rem 0 .8rem}
+.course{display:inline-block;font-size:.9rem;font-weight:600;color:var(--accent-ink);background:var(--accent);border-radius:5px;padding:.1rem .6rem}
+.course.win{background:var(--signal);color:#14233b}
+
+/* Contact */
+.contact{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.contact strong{display:inline-block;min-width:5.5rem}
+
+footer{margin-top:3rem;padding:1.5rem 1.25rem;text-align:center;color:var(--muted);border-top:1px solid var(--line);font-size:.95rem}
+
+@media (min-width:700px){
+  .skills{grid-template-columns:repeat(3,1fr)}
+  .cards{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .wave path{animation:none}
+}
+</style>
+</head>
+<body id="top">
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top">Saria Aslam</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#workshops">Workshops</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Electrical Engineering, Institute of Space Technology</span>
+    <h1>Saria Aslam</h1>
+    <p>Electrical engineering student who likes electronics, space science and working in a team.</p>
+    <svg class="wave" viewBox="0 0 600 80" preserveAspectRatio="none" aria-hidden="true">
+      <path pathLength="1" d="M0 40 C25 0,50 0,75 40 S125 80,150 40 S200 0,225 40 S275 80,300 40 S350 0,375 40 S425 80,450 40 S500 0,525 40 S575 80,600 40"/>
+    </svg>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+    <p class="reg">Registration no. 260401031</p>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <h2>About me</h2>
+    <p>I am Saria Aslam, an undergraduate student of Electrical Engineering at the Institute of Space Technology (IST), Islamabad.</p>
+    <p>I enjoy turning classroom ideas into working results, whether that is a lab report in LaTeX, a web page in HTML or a group presentation. I communicate clearly, work well in a team, and I am a member of the IST Sports Society.</p>
+  </section>
+
+  <section id="education">
+    <h2>Educational background</h2>
+    <ol class="timeline">
+      <li>
+        <h3>BS Electrical Engineering</h3>
+        <p class="meta">Institute of Space Technology (IST), Islamabad. Currently enrolled.</p>
+      </li>
+      <li>
+        <h3>Intermediate</h3>
+        <p class="meta">Superior College. Scored 84%.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="skills">
+    <h2>Skills and interests</h2>
+    <div class="skills">
+      <div>
+        <h3>Technical</h3>
+        <ul class="chips">
+          <li>HTML</li><li>CSS</li><li>MS Office</li><li>GitHub</li><li>LaTeX (Overleaf)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Personal</h3>
+        <ul class="chips">
+          <li>Communication</li><li>Teamwork</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Interests</h3>
+        <ul class="chips">
+          <li>Sports</li><li>Electronics</li><li>Space science</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects and achievements</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Lab reports in Word and LaTeX</h3>
+        <p>Formatted ICT lab reports in Microsoft Word, then in LaTeX using Overleaf.</p>
+        <span class="course">Applications of ICT</span>
+      </article>
+      <article class="card">
+        <h3>HTML basics lab</h3>
+        <p>Built my first web page with headings, lists, links and images.</p>
+        <span class="course">Applications of ICT</span>
+      </article>
+      <article class="card">
+        <h3>Applied Physics lab reports</h3>
+        <p>Group reports on the Atwood machine, pendulum, reflection, color addition and gravitational acceleration experiments.</p>
+        <span class="course">Applied Physics</span>
+      </article>
+      <article class="card">
+        <h3>Russia cultural presentation</h3>
+        <p>Group presentation on Russian culture and how it compares with Pakistan.</p>
+        <span class="course">Functional English</span>
+      </article>
+      <article class="card">
+        <h3>Sports Society member</h3>
+        <p>Joined the IST Sports Society as a hospitality member.</p>
+        <span class="course win">Achievement</span>
+      </article>
+      <article class="card">
+        <h3>Personal portfolio on GitHub Pages</h3>
+        <p>Designed in HTML and CSS and published publicly with GitHub Pages.</p>
+        <span class="course">Web development</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="workshops">
+    <h2>Workshops</h2>
+    <article class="card">
+      <h3>GitHub workshop</h3>
+      <p>Learned how to create a repository, commit changes, use branches and publish a site with GitHub Pages.</p>
+    </article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li><strong>Email:</strong> <a href="mailto:sariaaslam03@gmail.com">sariaaslam03@gmail.com</a></li>
+      <li><strong>GitHub:</strong> <a href="https://github.com/sariaaslam1">github.com/sariaaslam1</a></li>
+      <li><strong>Location:</strong> Islamabad, Pakistan</li>
+    </ul>
+  </section>
+</main>
+
+<footer>Saria Aslam, 260401031. Built with HTML and CSS.</footer>
+
+</body>
+</html>
